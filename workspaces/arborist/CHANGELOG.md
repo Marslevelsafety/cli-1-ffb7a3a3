@@ -1,5 +1,9 @@
 # Changelog
 
+## [9.9.2](https://github.com/npm/cli/compare/arborist-v9.9.1...arborist-v9.9.2) (2026-08-27)
+### Bug Fixes
+* [`7e0d7e2`](https://github.com/npm/cli/commit/7e0d7e265321b109c21a41a75711dd2e20d0e918) [#9903](https://github.com/npm/cli/pull/9903) arborist: don't fetch packuments for uninstallable optional peer deps (#9903) (@github-actions[bot], @danielroe)
+
 ## [9.9.1](https://github.com/npm/cli/compare/arborist-v9.9.0...arborist-v9.9.1) (2026-07-28)
 ### Bug Fixes
 * [`aea0c6e`](https://github.com/npm/cli/commit/aea0c6e13c9160327659b809d5b9f7369f093ea0) [#9808](https://github.com/npm/cli/pull/9808) arborist: avoid crash when peer back-off detaches a node (#9808) (@github-actions[bot], @manzoorwanijk)
